@@ -7,7 +7,7 @@ date: 2026-12-11T09:00:00.000Z
 photo:
   enable: true
   image: /images/nieuws/2026/blokindeling2027open.jpg
-  photographer: --
+  photographer: Alex Rutten
 categories:
   - "2027"
   - All

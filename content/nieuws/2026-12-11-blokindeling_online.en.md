@@ -6,8 +6,8 @@ draft: false
 date: 2026-12-11T09:00:00.000Z
 photo:
   enable: true
-  image: /images/nieuws/2026/Post_blokindeling2.jpg
-  photographer: --
+  image: /images/nieuws/2026/blokindeling2027open.jpg
+  photographer: Alex Rutten
 categories:
   - "2027"
   - All
