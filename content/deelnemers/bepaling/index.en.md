@@ -12,12 +12,12 @@ menu:
 <!-- March 7 and 8, 2026, the Head of the River Amstel will take place. This 8 km classic for coxed fours and eights has long been the opening event of the rowing competition season. With approximately 3,000-3,500 participants, the Head is the largest rowing competition in the Netherlands in terms of participants. Want to participate? In December 2025, you can review the Rules and Regulations for the Head of the River 2026 here. -->
 
 
-Below you will find the Rules and Regulations of the Head of the River 2025.
+Below you will find the Rules and Regulations of the Head of the River 2027.
 
 ## Regulations
-The regatta takes place on Saturday, March 7th, and Sunday, March 8th, 2026.
+The regatta takes place on Saturday, March 6th, and Sunday, March 7th, 2027.
 
-#### Racetype
+#### Race type
 
 Headrace over approximately 8 km.
 
@@ -29,32 +29,32 @@ wedstrijdleiding@headoftheriver.nl
 #### Head of the Jury: 
 
 Mark Greefhorst
+jury@headoftheriver.nl
 
 #### Entries: 
 
-Find out how to register on our Entries page. Registration closes on Saturday, 28th of February at 23.59 hr. via the KNRB registration site.
+Find out how to register on our Entries page. Registration closes on Saturday, 27th of February at 23.59 hr. via the KNRB registration site.
 
 #### Entry fees: 
 
-- Coastal €45
-- Four €100
-- Eight €135
+- Four €105
+- Eight €140
 - Corporate Four €275.
 - Corporate Eight €350.
 
-Entry fees include KNRB competition license surcharge. Please pay before Tuesday, 3 March at 20:00 hrs. to IBAN NL 71 INGB 0006 6289 83, in the name of Amsterdamsche Roeibond in Amsterdam. Sometimes a BIC/Swift code is requested: INGBNL2A.
-Please include the name of the registering rowing club.
+Entry fees include KNRB competition license surcharge. Please pay before Tuesday, 3 March 2027 at 20:00 hrs. to IBAN NL 71 INGB 0006 6289 83, in the name of Amsterdamsche Roeibond in Amsterdam. Sometimes a BIC/Swift code is requested: INGBNL2A.
+Please include "Head 2027" + the name of the registering rowing club.
 
 #### Draw:
 
-The draw will take place Monday, March 2nd at 20:00 hrs. in Amsterdam.
+The draw will take place Monday, March 1st at 20:00 hrs. in Amsterdam.
 
 #### Weigh-in:
 
-Weigh-in will take place at Skøll Rowing Club (Jan Vroegopsingel 6 1096CN Amsterdam). Rowers will be weighed between 3 and 2 hours before the start. Coxswains do not have to weigh in under Dutch Rules of Racing.    
+Weigh-in will take place at Skøll Rowing Club (Jan Vroegopsingel 6 1096CN Amsterdam). Rowers will be weighed between 3 and 2 hours before the start of the event. Coxswains do not have to weigh in under Dutch Rules of Racing.    
 
 #### Combining of events:
-Events in which 3 or fewer teams were registered at the time of closing of the registration will be merged with a higher event. Events for seniors will first be merged with a higher event based on performance points and then based on weight category. In the case of Masters, the event will be merged with a event with a younger average crew age. If there are no more events to merge an event with insufficient registrations, the event will not be rowed.
+Events in which 3 or fewer teams were registered at the time of closing of the registration will be merged with a higher event. Events for seniors will first be merged with a higher event based on performance points and then based on weight category. In the case of Masters, the event will be merged with an event with a younger average crew age. If there are no more events to merge an event with insufficient registrations, the event will not be rowed.
 
 #### Coxswain Meeting:
 
@@ -64,11 +64,11 @@ With the exception of coxswains in the junior 16 events, a cox of any crew has t
 
 #### Placement:
 
-Last year’s finish time determines the starting order. For Masters teams, a team must “match” with a team from last year (50% same rowers or more). Only the fastest 50% of the matched teams will be placed. Starting positions of all other Master’s teams will be drawn by lottery after the seeded crews. For the remaining events (as before) the club results from last year applies. If more teams per rowing club are entered in the same event, the club’s team numbering will be used for placement.
+Last year’s finish time determines the starting order. For Masters crews, a team must “match” with a team from last year (50% same rowers or more). Only the fastest 50% of the matched crews will be placed. Starting positions of all other Masters crews will be drawn by lottery after the seeded crews. For the remaining events (as before) the club results from last year apply. If more crews per rowing club are entered in the same event, the club’s team numbering will be used for placement.
 
 #### Pennants:
 
-Pennants will be awarded to the fastest Dutch club eight in the elite men and women events. In case the elite event is not held, or the is no club eight in the event, the pennant is awarded to the best performing club eight in the next highest event based on performance points.
+Pennants will be awarded to the fastest Dutch club eight in the elite men and women events. In case the elite event is not held, or there is no club eight in the event, the pennant is awarded to the best performing club eight in the next highest event based on performance points.
 
 #### Boat trailers:
 
@@ -78,7 +78,7 @@ Boat trailers need to be registered in advance at the organizing committee. Chec
 
 ## Rules
 
-RULES FOR RACING LONG DISTANCE CHAMPIONSHIP RACE: THE HEAD OF THE RIVER AMSTEL 2025
+RULES FOR RACING LONG DISTANCE CHAMPIONSHIP RACE: THE HEAD OF THE RIVER AMSTEL 2027
 
 1. **GENERAL**   
 
@@ -102,7 +102,9 @@ RULES FOR RACING LONG DISTANCE CHAMPIONSHIP RACE: THE HEAD OF THE RIVER AMSTEL 2
     - At any time after the draw and on race days, changes shall be made via the KNRB registration system.
     - On race days, changes can also be reported in writing at the desk.   
 
-    If the change results in the team no longer being eligible to start in the field in which they are registered, the change will be refused. A change will never result in a change of the field in which the team starts.
+    If the change results in the team no longer being eligible to start in the field in which they are registered, the change will be refused. A change will never result in a change of the field in which the team starts.   
+
+    The Rules of Racing define a mixed crew as a crew consisting of at least 50% women and at least one man. As long as a crew entered in a mixed event meets this criterion, changes to the crew composition are permitted, including replacing a man with a woman or vice versa.
 
 4. **STARTING ORDER**
 
@@ -196,11 +198,11 @@ RULES FOR RACING LONG DISTANCE CHAMPIONSHIP RACE: THE HEAD OF THE RIVER AMSTEL 2
 
 13. **RACE COURSE**
     
-    The length of the course for all teams is approximately 8 kilometers. The start is at Ouderkerk, at Amsteldijk Noord 37. The finish is in Amsterdam at KARZV De Hoop.   
+    The length of the course for all crews is approximately 8 kilometers. The start is at Ouderkerk, at Amsteldijk Noord 37. The finish is in Amsterdam at KARZV De Hoop.   
 
-    For coastal teams and junior 16 teams, the course is approximately 5 kilometers. The start is in Amstelveen, at Amsteldijk Noord 127-134. The finish is in Amsterdam at KARZV De Hoop.
+    For junior 16 crews, the course is approximately 5 kilometers. The start is in Amstelveen, at Amsteldijk Noord 127-134. The finish is in Amsterdam at KARZV De Hoop.
  
-    Check the [coxwains page](../stuurliedeninstructie/) for the current course map and further details.
+    Check the [coxswains page](../stuurliedeninstructie/) for the current course map and further details.
 
 14. **PRESTART, START AND FINISH**
     
@@ -278,11 +280,7 @@ RULES FOR RACING LONG DISTANCE CHAMPIONSHIP RACE: THE HEAD OF THE RIVER AMSTEL 2
     The awards ceremony will take place after the Board of the Jury has determined , at minimum, the first three places of every division for which there is an award. The waiting time will be, at minimum, one hour after the finish of the last team in the block.
 </div>
 
-23. **COASTAL ROWING**
-
-    The Head of the River Amstel intends to issue Coastal numbers for men’s and women’s Coastal fours. For the rules regarding Coastal Rowing please refer Article 58 of the Rules of Rowing Competitions.
-
-24. **DEVIATIONS FROM THE RULES**
+23. **DEVIATIONS FROM THE RULES**
 
     Deviations from the rules above shall be made if special circumstances and/or good seamanship and sportsmanship so require.   
 

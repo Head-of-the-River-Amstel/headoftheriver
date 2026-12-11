@@ -11,11 +11,11 @@ menu:
 ---
 <!-- Op 7 en 8 maart 2026 vind de Head of the River Amstel plaats. Deze klassieker van 8 km voor gestuurde vieren en achten opent sinds lange tijd het roeiwedstrijdseizoen. Met circa 3000-3500 deelnemers is de Head de grootste roeiwedstrijd qua deelnemers in Nederland.  Wil je meedoen? In december 2025 kun je hier de Bepalingen en Reglementen voor de Head of the River 2026 inzien. -->
 
-Hieronder vind je de Bepalingen en Reglementen van de Head of the River 2026.
+Hieronder vind je de Bepalingen en Reglementen van de Head of the River 2027.
 
 ### Bepalingen
 
-De regatta vindt plaats op zaterdag 7 en zondag 8 maart 2026
+De regatta vindt plaats op zaterdag 6 en zondag 7 maart 2027
 
 #### Racetype:
 Tijdwedstrijd
@@ -29,20 +29,19 @@ Mark Greefhorst
 jury@headoftheriver.nl
 
 #### Inschrijving:
-Tot zaterdag 28 februari 23.59 uur via het KNRB inschrijfprogramma.
+Tot zaterdag 27 februari 23.59 uur via het KNRB inschrijfprogramma.
 
 #### Inschrijfgeld: 
 
-1.  Coastal €45,-
-2.  Vier €100,-
-3.  Acht €135,-
-4.  Bedrijfsvier €275,-
-5.  Bedrijgsacht €350,-
+- Vier €105,-
+- Acht €140,-
+- Bedrijfsvier €275,-
+- Bedrijfsacht €350,-
 
-Inschrijfgelden zijn inclusief KNRB-wedstrijdlicentietoeslag. Betalen voor dinsdag 3 maart 20:00 uur op IBAN NL 71 INGB 0006 6289 83, t.n.v. Amsterdamsche Roeibond te Amsterdam o.v.v. Head 2026 + naam van de (inschrijvende) roeivereniging.
+Inschrijfgelden zijn inclusief KNRB-wedstrijdlicentietoeslag. Betalen voor dinsdag 3 maart 20:00 uur op IBAN NL 71 INGB 0006 6289 83, t.n.v. Amsterdamsche Roeibond te Amsterdam o.v.v. Head 2027 + naam van de (inschrijvende) roeivereniging.
 
 #### Loting:
-Maandag 2 maart 20:00 uur te Amsterdam.
+Maandag 1 maart 20:00 uur te Amsterdam.
 #### Weging:
 Roeivereniging Skøll, Jan Vroegopsingel 6, tussen 3 en 2 uur voor de start van het veld.
 #### Samenvoegen van velden:
@@ -64,7 +63,7 @@ Botenwagens dienen vooraf te worden aangemeld bij de organisatie. Voor meer info
 
 ## Reglementen
 
-REGLEMENTEN VOOR DE WEDSTRIJD OM HET LANGE AFSTANDKAMPIOENSCHAP VAN DE AMSTEL 2025
+REGLEMENTEN VOOR DE WEDSTRIJD OM HET LANGE AFSTANDKAMPIOENSCHAP VAN DE AMSTEL 2027
 
 1. **ALGEMEEN**   
     De wedstrijd wordt gehouden in achten en gestuurde vieren voor dames en heren, die lid zijn van een bij de KNRB aangesloten vereniging of bij een ander lid van de FISA. De wedstrijd wordt gehouden onder de reglementen van de KNRB en de hieronder volgen de uitzonderingen en bijzondere bepalingen. Velden voor eerstejaars ploegen en gevorderden staan niet open voor buitenlandse ploegen.   
@@ -88,7 +87,9 @@ REGLEMENTEN VOOR DE WEDSTRIJD OM HET LANGE AFSTANDKAMPIOENSCHAP VAN DE AMSTEL 20
     -   Wijziging geschiedt via het KNRB inschrijfsysteem, ook na loting en op de wedstrijddagen
     -   Op de wedstrijddagen kan een wijziging ook schriftelijk aan de balie worden gemeld.
 
-    Indien de wijziging ertoe leidt dat de ploeg niet meer startgerechtigd is voor het veld waarin zij staat ingeschreven zal de wijziging worden geweigerd. Een wijziging leidt nooit tot een wijziging van het veld waarin de ploeg start.
+    Indien de wijziging ertoe leidt dat de ploeg niet meer startgerechtigd is voor het veld waarin zij staat ingeschreven zal de wijziging worden geweigerd. Een wijziging leidt nooit tot een wijziging van het veld waarin de ploeg start.   
+
+    Het reglement voor roeiwedstrijden definieert een mixed ploeg als een ploeg die bestaat uit tenminste 50% vrouwen en tenminste één man. Zolang een in het mixed veld ingeschreven ploeg voldoet aan dit criterium is het toegestaan om de ploegsamenstelling te wijzigen en dus een man door een vrouw te vervangen of andersom.
 
 4. **STARTVOLGORDE**
 
@@ -183,7 +184,7 @@ REGLEMENTEN VOOR DE WEDSTRIJD OM HET LANGE AFSTANDKAMPIOENSCHAP VAN DE AMSTEL 20
 
     De start ligt bij Ouderkerk, bij Amsteldijk Noord 37. De finish is in Amsterdam bij KARZV De Hoop.   
     
-    Voor coastal ploegen en junioren 16 ploegen is de baan ongeveer 5 kilometer. De start ligt in Amstelveen, bij Amsteldijk Noord 127-134. De finish is in Amsterdam bij KARZV De Hoop.   
+    Voor junioren 16 ploegen is de baan ongeveer 5 kilometer. De start ligt in Amstelveen, bij Amsteldijk Noord 127-134. De finish is in Amsterdam bij KARZV De Hoop.   
 
     Kijk op de [stuurliedenpagina](../stuurliedeninstructie/) voor de actuele baankaart.
 
@@ -265,10 +266,6 @@ REGLEMENTEN VOOR DE WEDSTRIJD OM HET LANGE AFSTANDKAMPIOENSCHAP VAN DE AMSTEL 20
     De prijsuitreiking kan plaatsvinden nadat de Juryraad tenminste de eerste drie plaatsen van de divisies waarvoor de prijsuitreiking plaats vindt, heeft vastgesteld. Waarbij er minimaal een uur gewacht wordt na het finishen van de laatste ploeg in het blok.
 </div>
 
-23. **COASTAL ROWING**
-
-    De Head of the River Amstel is voornemens om Coastal nummers uit te schrijven voor heren en dames Coastal vieren. Voor de reglementen omtrent Coastal Rowing verwijzen we u naar artikel 58 van het Regelement voor Roeiwedstrijden. In afwijking van het reglement kunnen ook de in dit reglement bepaalde tijdstraffen worden toegepast. 
-
-24. **AFWIJKING VAN DE BEPALINGEN**
+23. **AFWIJKING VAN DE BEPALINGEN**
 
     Van de hierboven omschreven bepalingen moet worden afgeweken voor zover de eisen van goed zeemanschap en sportiviteit dit onder bijzondere omstandigheden vereisen.
