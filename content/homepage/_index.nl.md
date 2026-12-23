@@ -18,9 +18,24 @@ quick_links:
 message:
   enable: true
   image: "images/poster/poster_HOTR_2027_large.png"
-  title: "Head of the River Amstel"
-  subtitle: "De traditionele opening van het Nederlandse roeiseizoen"
-  description: "Ieder eerste weekend van maart vormt de Head of the River Amstel de traditionele opening van het Nederlandse roeiseizoen. Op het bijna acht kilometer lange parcours over de Amstel komen duizenden roeiers uit binnen- en buitenland samen voor een van de meest prestigieuze langeafstandswedstrijden van Nederland. Sinds 1933 brengt de Head topsport en breedtesport samen: van Olympische medaillewinnaars en nationale selecties tot studentenploegen, verenigingsroeiers en nieuwe talenten. Langs de oevers genieten duizenden toeschouwers van een unieke combinatie van sport, historie en traditie. Voor generaties roeiers is de Head meer dan een wedstrijd; het is een vast ijkpunt op de kalender en de start van een nieuw roeiseizoen."
+  image_alt: "Poster van de Head of the River Amstel, 6 en 7 maart 2027"
+  date: "6 & 7 maart 2027"
+  title:
+    - "Acht kilometer."
+    - "Eén rivier."
+    - "Duizenden roeiers."
+  description: "Ieder eerste weekend van maart opent de Head of the River Amstel het Nederlandse roeiseizoen. Olympische medaillewinnaars, studentenploegen, verenigingsroeiers en nieuwe talenten varen dezelfde race, met duizenden toeschouwers langs de oevers."
+  closing: "Meer dan een wedstrijd: hier begint het seizoen."
+  link:
+    label: "Lees meer over de historie"
+    url: "over/historie/"
+  facts:
+    - value: "± 8 km"
+      label: "over de Amstel"
+    - value: "Sinds 1933"
+      label: "een roeitraditie"
+    - value: "2 dagen"
+      label: "vol races"
 
 
 # Live video

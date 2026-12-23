@@ -18,28 +18,48 @@
 <!-- Message -->
 {{ with .Params.message }}
 {{ if .enable }}
-<section class="section-home mt-2 mb-2" style="background-color: rgb(255, 255, 255); ">
+<section class="message-hero mt-4">
   <div class="container">
-    <div class="row justify-center">
-      <div class="lg:col-10 mb-2 mt-2 text-center ">
-        <h3 class="text-black dark:text-darkmode-dark">{{ .title | markdownify }}</h3>
-        {{ with .subtitle }}
-        <h4 class="mb-3 text-black dark:text-darkmode-dark">{{ . | markdownify }}</h4>
-        {{ end }}
-        <h5 class="text-black dark:text-darkmode-dark">{{ .description | markdownify }}</h5>
-        {{ $title := .title }}
-        {{ with .image }}
-        {{ with resources.Get . }}
-        {{/* js/lightbox.js opens links to images in a modal */}}
-        <a href="{{ .RelPermalink }}" class="mt-4 inline-block">
-          <img src="{{ .RelPermalink }}" alt="{{ $title | plainify }}" width="{{ .Width }}" height="{{ .Height }}" loading="lazy" class="mx-auto h-auto w-full rounded" style="max-width: 200px;">
-        </a>
-        {{ else }}
-        {{ warnf "Homepage message image not found in assets: %s" . }}
-        {{ end }}
+    <div class="message-hero-grid">
+      <div class="message-hero-text">
+        {{ with .date }}<p class="message-hero-date">{{ . }}</p>{{ end }}
+        <h2 class="message-hero-title">
+          {{ range .title }}<span>{{ . }}</span> {{ end }}
+        </h2>
+        <p>{{ .description | markdownify }}</p>
+        {{ with .closing }}<p class="message-hero-closing">{{ . | markdownify }}</p>{{ end }}
+        {{ with .link }}
+        <a href="{{ .url | relLangURL }}" class="message-hero-link">{{ .label }}</a>
         {{ end }}
       </div>
+      {{ $alt := .image_alt }}
+      {{ with .image }}
+      {{ with resources.Get . }}
+      {{ $poster := .Resize "640x webp q85" }}
+      {{/* js/lightbox.js opens links to images in a modal */}}
+      <a href="{{ .RelPermalink }}" class="message-hero-poster">
+        <img src="{{ $poster.RelPermalink }}" alt="{{ $alt }}" width="{{ $poster.Width }}" height="{{ $poster.Height }}" loading="lazy">
+      </a>
+      {{ else }}
+      {{ warnf "Homepage message image not found in assets: %s" . }}
+      {{ end }}
+      {{ end }}
     </div>
+    {{ with .facts }}
+    <ul class="message-hero-facts">
+      {{ range . }}
+      <li><strong>{{ .value }}</strong><span>{{ .label }}</span></li>
+      {{ end }}
+    </ul>
+    {{ end }}
+  </div>
+  <div class="message-hero-waves" aria-hidden="true">
+    {{/* The path repeats every 720 units, so shifting it by half its width loops seamlessly */}}
+    {{ range slice "back" "front" }}
+    <svg class="message-hero-wave-{{ . }}" viewBox="0 0 2880 60" preserveAspectRatio="none" focusable="false">
+      <path d="M0 30Q180 0 360 30T720 30T1080 30T1440 30T1800 30T2160 30T2520 30T2880 30V60H0Z" />
+    </svg>
+    {{ end }}
   </div>
 </section>
 {{ end }}
