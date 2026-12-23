@@ -16,11 +16,12 @@ quick_links:
 
 # Message
 message:
-  enable: false
-  title: "Wat een onvergetelijke editie van de Head of the River Amstel 2026! 🎉"
-  description: "Met trots kijken we terug op een prachtige wedstrijd, vol passie, sportiviteit en onvergetelijke momenten. En wat was het speciaal om onze allereerste TV-uitzending te mogen beleven. En interessante gasten uit de roeiwereld te mogen interviewen. Een mijlpaal die we met z’n allen koesteren.    
-    Een extra dikke dankjewel voor iedereen die dit evenement mogelijk heeft gemaakt: onze geweldige deelnemers, toegewijde vrijwilligers, ARB-leden en alle anderen die achter de schermen hebben gewerkt. Jullie hebben de Head tot een enorm succes gemaakt!    
-    We hopen jullie volgend jaar weer allemaal te mogen verwelkomen!"
+  enable: true
+  image: "images/poster/poster_HOTR_2027_large.png"
+  title: "Head of the River Amstel"
+  subtitle: "De traditionele opening van het Nederlandse roeiseizoen"
+  description: "Ieder eerste weekend van maart vormt de Head of the River Amstel de traditionele opening van het Nederlandse roeiseizoen. Op het bijna acht kilometer lange parcours over de Amstel komen duizenden roeiers uit binnen- en buitenland samen voor een van de meest prestigieuze langeafstandswedstrijden van Nederland. Sinds 1933 brengt de Head topsport en breedtesport samen: van Olympische medaillewinnaars en nationale selecties tot studentenploegen, verenigingsroeiers en nieuwe talenten. Langs de oevers genieten duizenden toeschouwers van een unieke combinatie van sport, historie en traditie. Voor generaties roeiers is de Head meer dan een wedstrijd; het is een vast ijkpunt op de kalender en de start van een nieuw roeiseizoen."
+
 
 # Live video
 videolink: 

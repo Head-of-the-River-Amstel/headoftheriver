@@ -23,7 +23,21 @@
     <div class="row justify-center">
       <div class="lg:col-10 mb-2 mt-2 text-center ">
         <h3 class="text-black dark:text-darkmode-dark">{{ .title | markdownify }}</h3>
+        {{ with .subtitle }}
+        <h4 class="mb-3 text-black dark:text-darkmode-dark">{{ . | markdownify }}</h4>
+        {{ end }}
         <h5 class="text-black dark:text-darkmode-dark">{{ .description | markdownify }}</h5>
+        {{ $title := .title }}
+        {{ with .image }}
+        {{ with resources.Get . }}
+        {{/* js/lightbox.js opens links to images in a modal */}}
+        <a href="{{ .RelPermalink }}" class="mt-4 inline-block">
+          <img src="{{ .RelPermalink }}" alt="{{ $title | plainify }}" width="{{ .Width }}" height="{{ .Height }}" loading="lazy" class="mx-auto h-auto w-full rounded" style="max-width: 200px;">
+        </a>
+        {{ else }}
+        {{ warnf "Homepage message image not found in assets: %s" . }}
+        {{ end }}
+        {{ end }}
       </div>
     </div>
   </div>

@@ -11,15 +11,16 @@ quick_links:
   ql_col1_link: "deelnemers/tijdschema/"
   ql_col2: Participants
   ql_col2_link: "deelnemers/"
-  ql_col3: Results
-  ql_col3_link: "over/uitslagenarchief"
+  ql_col3: Pre-registration
+  ql_col3_link: "deelnemers/inschrijving/"
 
 # Message
 message:
-  enable: false
-  title: "What an unforgettable edition of the Head of the River Amstel 2026! 🎉"
-  description: "With pride, we look back on a wonderful race, full of passion, sportsmanship, and unforgettable moments. And how special it was to experience our very first TV broadcast. And to interview interesting guests from the rowing world. A big thank you to everyone who made this event possible: our amazing participants, dedicated volunteers, ARB members, and everyone else who worked behind the scenes. You made the Head a huge success!    
-    We hope to welcome you all again next year!"
+  enable: true
+  image: "images/poster/poster_HOTR_2027_large.png"
+  title: "Head of the River Amstel"
+  subtitle: "The traditional opening of the Dutch rowing season"
+  description: "Every first weekend of March, the Head of the River Amstel marks the traditional opening of the Dutch rowing season. On the nearly eight-kilometer course along the Amstel, thousands of rowers from the Netherlands and abroad come together for one of the most prestigious long-distance races in the country. Since 1933, the Head has brought together elite and amateur sports: from Olympic medalists and national selections to student crews, club rowers, and emerging talents. Along the banks, thousands of spectators enjoy a unique combination of sport, history, and tradition. For generations of rowers, the Head is more than a race; it is a fixed point on the calendar and the start of a new rowing season."
 
 # Live video
 videolink: 
