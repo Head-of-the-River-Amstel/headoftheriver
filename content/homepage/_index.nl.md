@@ -7,12 +7,18 @@ slider:
 
 # Quick links menu
 quick_links:
-  ql_col1: Blokindeling
-  ql_col1_link: "deelnemers/tijdschema/"
-  ql_col2: Deelnemers
-  ql_col2_link: "deelnemers/"
-  ql_col3: Uitslagen
-  ql_col3_link: "over/uitslagenarchief"
+  - title: "Blokindeling"
+    text: "Wanneer vaart jouw ploeg?"
+    link: "deelnemers/tijdschema/"
+    icon: "fa-calendar-days"
+  - title: "Deelnemers"
+    text: "Alles voor jou en je ploeg"
+    link: "deelnemers/"
+    icon: "fa-users"
+  - title: "Uitslagen"
+    text: "Bekijk de afgelopen edities"
+    link: "over/uitslagenarchief/"
+    icon: "fa-trophy"
 
 # Message
 message:

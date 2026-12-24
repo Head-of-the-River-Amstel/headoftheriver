@@ -9,16 +9,20 @@
 {{ end }}
 <!-- /slider image -->
 
+{{/* The quick links and message share one blue background */}}
+{{ $intro := and .Params.message .Params.message.enable }}
+{{ if $intro }}<div class="home-intro">{{ end }}
+
 <!-- Quick link menu -->
 {{ with .Params.quick_links }}
 {{/*  {{ partial "essentials/quick_links_small_buttons" . }}  */}}
-{{ partial "essentials/quick_links_three_buttons" . }}
+{{ partial "essentials/quick_links_cards" . }}
 {{ end }}
 
 <!-- Message -->
 {{ with .Params.message }}
 {{ if .enable }}
-<section class="message-hero mt-4">
+<section class="message-hero">
   <div class="container">
     <div class="message-hero-grid">
       <div class="message-hero-text">
@@ -53,88 +57,25 @@
     </ul>
     {{ end }}
   </div>
-  <div class="message-hero-waves" aria-hidden="true">
-    {{/* The path repeats every 720 units, so shifting it by half its width loops seamlessly */}}
-    {{ range slice "back" "front" }}
-    <svg class="message-hero-wave-{{ . }}" viewBox="0 0 2880 60" preserveAspectRatio="none" focusable="false">
-      <path d="M0 30Q180 0 360 30T720 30T1080 30T1440 30T1800 30T2160 30T2520 30T2880 30V60H0Z" />
-    </svg>
-    {{ end }}
-  </div>
+  {{ partial "components/waves" "bottom" }}
 </section>
 {{ end }}
 {{ end }}
 <!-- /message -->
 
-{{/*  <!-- End movie -->
-<section class="section-home mt-4 mb-4">
-  <div class="container">
-    <div class="row justify-center">
-      <div class="lg:col-10 text-center">
-        {{ $endmovie := resources.Get "images/homepage/endmovie_head2026_red.mp4" }}
-        <video id="endmovie-video" class="w-full h-auto rounded" style="max-width: 250px; margin: 0 auto;" controls controlsList="nodownload" playsinline muted autoplay preload="metadata">
-          <source src="{{ $endmovie.RelPermalink }}" type="video/mp4">
-        </video>
-        <div class="mt-3">
-          <button id="endmovie-audio-toggle" type="button" aria-pressed="false"
-            style="background: rgba(0,0,0,0.75); color: #fff; border: 1px solid rgba(255,255,255,0.6); padding: 8px 12px; border-radius: 6px;">
-            Sound: Off
-          </button>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<script>
-  (function () {
-    var video = document.getElementById("endmovie-video");
-    var toggle = document.getElementById("endmovie-audio-toggle");
-    if (!video || !toggle) return;
-
-    function renderState() {
-      var isMuted = video.muted;
-      toggle.textContent = isMuted ? "Sound: Off" : "Sound: On";
-      toggle.setAttribute("aria-pressed", String(!isMuted));
-    }
-
-    toggle.addEventListener("click", function () {
-      video.muted = !video.muted;
-      renderState();
-    });
-
-    renderState();
-  })();
-</script>
-<!-- /End movie -->  */}}
+{{ if $intro }}</div>{{ end }}
 
 <!-- Live video -->
 {{ with .Params.videolink }}
-{{if .enable}}
-<section class="section-home ">
-  <div class="container">
-    <div class="row justify-center">
-      <div class="lg:col-10 mb-4 mt-4 text-center">
-        <h2>{{ .title }}</h2>
-        {{/*  <h2>{{i18n "livevideo"}}</h2>  */}}
-      </div>
+{{ if .enable }}
+<section class="home-section">
+  <div class="container home-video">
+    <div class="home-heading">
+      <h2>{{ .title }}</h2>
     </div>
-    <div class="row justify-center">
-      <div class="lg:col-10 mb-4 mt-4 text-center">
-        <h5>{{ .description }}</h5>
-        <h5><a href="{{ .description_link }}" rel="noopener noreferrer" style="text-decoration: underline;">{{ .description_link_text }}</a></h5>
-      </div>
-    </div>
-    <div class="row justify-center">
-      <div class="lg:col-10 mb-4 mt-4 text-center ">
-        <div class="video-container">
-          <iframe width="560" height="315" src="{{ .url}}" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        </div>
-    </div>
-      <div class="row justify-center">
-        <div class="lg:col-10 mb-4 mt-4 text-center">
-          <p><a href="{{ .alt_text_link }}" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;">{{ .alt_text }}</a></p>
-        </div>
-    </div>
+    <p>{{ .description }} <a href="{{ .description_link }}">{{ .description_link_text }}</a></p>
+    <iframe src="{{ .url }}" title="{{ .title }}" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <p><a href="{{ .alt_text_link }}" target="_blank" rel="noopener noreferrer">{{ .alt_text }}</a></p>
   </div>
 </section>
 {{ end }}
@@ -142,14 +83,13 @@
 <!-- /Live video -->
 
 <!-- Laatste Nieuws -->
-<section class="section-home">
-  <div class="container" style="margin:auto;">
-    <div class="row justify-center">
-      <div class="lg:col-10 mb-8 mt-8 text-center">
-        <h2>{{i18n "news"}}</h2>
-      </div>
+<section class="home-section">
+  <div class="container">
+    <div class="home-heading">
+      <h2>{{ i18n "news" }}</h2>
+      <a href="{{ "nieuws/" | relLangURL }}" class="home-button">{{ i18n "all_news" }}</a>
     </div>
-    <div class="row justify-center">
+    <div class="home-cards">
       {{ range first 3 ( sort (where site.RegularPages "Section" "nieuws") "Date" "desc" ) }}
       {{ partial "page-card" . }}
       {{ end }}
@@ -158,146 +98,64 @@
 </section>
 <!-- /Latest News -->
 
-<!-- Divider - Quote -->
-{{ with .Params.dividerquote }}
-<section class="section-home mt-8 mb-8 bg-theme-head">
+<!-- Quote and counters -->
+{{ $quote := .Params.dividerquote }}
+{{ $tiles := .Params.linktiles }}
+{{ if or $quote $tiles }}
+<section class="home-stats">
+  {{ partial "components/waves" "top" }}
   <div class="container">
-    <div class="row justify-center">
-      <div class="lg:col-10 mb-8 mt-8 text-center ">
-        <h3 class="text-white dark:text-darkmode-dark">{{ .title | markdownify }}</h3>
-      </div>
-    </div>
+    {{ with $quote }}<h2>{{ .title | markdownify }}</h2>{{ end }}
+    {{ with $tiles }}
+    <ul class="home-stats-list">
+      {{ range $i := seq 4 }}
+      {{ with index $tiles (printf "value%d" $i) }}
+      <li><strong data-count="{{ . }}">{{ . }}</strong><span>{{ index $tiles (printf "title%d" $i) }}</span></li>
+      {{ end }}
+      {{ end }}
+    </ul>
+    {{ with resources.Get "js/counter.js" }}
+    <script src="{{ .RelPermalink }}" defer></script>
+    {{ end }}
+    {{ end }}
   </div>
+  {{ partial "components/waves" "bottom" }}
 </section>
 {{ end }}
-<!-- /Divider - Quote -->
-
-<!-- Counters -->
-{{ with .Params.linktiles }}
-<section class="section-home">
-  <div class="container" >
-    <div class="row justify-center counters">
-      <div class="md:col-6 lg:col-3 mb-4">
-        <div class="bg-theme-light dark:bg-darkmode-theme-light rounded p-8 text-center " style="padding: 16px; height:100%;">
-          <div class="counter_container">
-            <div class="counter_layout counter">
-              <h1 class="counter_textmain"><span data-count={{ .value1| markdownify }}>0</span></h1>
-            </div>
-          </div>
-          <h4 class="mt-3 mb-3">{{ .title1 | markdownify }}</h4>
-        </div>
-      </div>
-      <div class="md:col-6 lg:col-3 mb-4">
-          <div class="bg-theme-light dark:bg-darkmode-theme-light rounded p-8 text-center"
-            style="padding: 16px; height:100%;">
-            <div class="counter_container">
-              <div class="counter_layout counter">
-                <h1 class="counter_textmain"><span data-count={{ .value2 | markdownify }}>0</span></h1>
-              </div>
-            </div>
-            <h4 class="mt-3 mb-3">{{ .title2 | markdownify }}</h4>
-          </div>
-      </div>
-      <div class="md:col-6 lg:col-3 mb-4">
-          <div class="bg-theme-light dark:bg-darkmode-theme-light rounded p-8 text-center"
-            style="padding: 16px; height:100%;">
-            <div class="counter_container">
-              <div class="counter_layout counter">
-                <h1 class="counter_textmain"><span data-count={{ .value3 | markdownify }}>0</span></h1>
-              </div>
-            </div>
-            <h4 class="mt-3 mb-3">{{ .title3 | markdownify }}</h4>
-          </div>
-      </div>
-      <div class="md:col-6 lg:col-3 mb-4">
-          <div class="bg-theme-light dark:bg-darkmode-theme-light rounded p-8 text-center"
-            style="padding: 16px; height:100%;">
-            <div class="counter_container">
-              <div class="counter_layout counter">
-                <h1 class="counter_textmain"><span data-count={{ .value4 | markdownify }}>0</span></h1>
-              </div>
-            </div>
-            <h4 class="mt-3 mb-3">{{ .title4 | markdownify }}</h4>
-          </div>
-      </div>
-    </div>
-    {{- $js_counter := resources.Get "js/counter.js" -}}
-    <script src="{{ $js_counter.Permalink }}"></script>
-  </div>
-</section>
-{{ end }}
-
-<!-- /Tiles -->
-
-{{/*  <!-- Horeca Partners -->
-<section class="section-home mb-8">
-  <div class="container">
-    <div class="row justify-center">
-      <h2 style="display: block; margin-left: auto; margin-right: auto; margin-bottom:10px; position:relative; text-align: center;">
-        {{i18n "hospitality_home"}}</h2>
-        <div style="display: flex; justify-content: center;">
-          <a href="{{ "/bezoekers/horecapartners/" | relLangURL }}">
-            {{ $imagePath:= "/images/bezoekers/horecapartners/partnercloud_2026-2.jpg" }}
-            <img src="{{ $imagePath}}" alt="Partnercloud" class="w-full h-auto" style="width: 700px; object-fit: cover;">
-          </a>
-        </div>
-      </div>
-  </div>
-</section>
-<!-- /Horeca Partners -->  */}}
+<!-- /Quote and counters -->
 
 <!-- Weather -->
-<section class="section-home mt-2 mb-4">
-  <div class="row items-center justify-between">
-    <div class="md:col-6 py-10 bg-theme-head">
-      <iframe width="325" height="325"
-        src="https://embed.windy.com/embed2.html?lat=52.264&lon=4.983&detailLat=60.172&detailLon=24.935&width=300&height=250&zoom=9&level=surface&overlay=wind&product=ecmwf&menu=&message=true&marker=&calendar=now&pressure=&type=map&location=coordinates&detail=&metricWind=m%2Fs&metricTemp=%C2%B0C&radarRange=-1"
-        frameborder="0"></iframe>
+<section class="home-section">
+  <div class="container">
+    <div class="home-heading">
+      <h2>{{ i18n "weather_home" }}</h2>
     </div>
-    <div class="md:col-6 py-8 text-center">
-      <iframe title="widget" width="100%" height="325px" frameBorder="0" scrolling="no" loading="lazy"
+    <div class="home-weather">
+      <iframe title="Windy.com" loading="lazy"
+        src="https://embed.windy.com/embed2.html?lat=52.264&lon=4.983&detailLat=60.172&detailLon=24.935&width=300&height=250&zoom=9&level=surface&overlay=wind&product=ecmwf&menu=&message=true&marker=&calendar=now&pressure=&type=map&location=coordinates&detail=&metricWind=m%2Fs&metricTemp=%C2%B0C&radarRange=-1"></iframe>
+      <iframe title="Weeronline" loading="lazy" scrolling="no"
         src="https://www.weeronline.nl/widget/weather?id=4058223"></iframe>
     </div>
+  </div>
 </section>
 <!-- /Weather -->
 
-
-
 <!-- Partners -->
 {{ with .Params.partners }}
-<section class="section-home mb-8">
+{{ $partners := . }}
+<section class="home-section">
   <div class="container">
-    <div class="row justify-center">
-      <h2
-        style="display: block; margin-left: auto; margin-right: auto; margin-bottom:10px; position:relative; text-align: center;">
-        {{i18n
-        "poweredBy"}}</h2>
-      <div class="bg-theme-light dark:bg-darkmode-theme-light rounded partners">
-        <div class="partners_logo_grid">
-          <div class="partners_grid_items">
-            <div class="partners_grid_item">
-              <a href="{{ .partner1_link }}" target="_blank">
-                <img src="{{ .partner1_logo }}" caption="" alt="logo">
-              </a>
-            </div>
-            <div class="partners_grid_item">
-              <a href="{{ .partner2_link }}" target="_blank">
-                <img src="{{ .partner2_logo }}" caption="" alt="logo">
-              </a>
-            </div>
-            <div class="partners_grid_item"> 
-              <a href="{{ .partner3_link }}" target="_blank">
-                <img src="{{ .partner3_logo }}" caption="" alt="logo">
-              </a>
-            </div>
-            <div class="partners_grid_item"> 
-              <a href="{{ .partner4_link }}" target="_blank">
-                <img src="{{ .partner4_logo }}" caption="" alt="logo">
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
+    <div class="home-heading">
+      <h2>{{ i18n "poweredBy" }}</h2>
+    </div>
+    <div class="home-partners">
+      {{ range $i := seq 4 }}
+      {{ with index $partners (printf "partner%d_logo" $i) }}
+      <a href="{{ index $partners (printf "partner%d_link" $i) }}" target="_blank" rel="noopener">
+        <img src="{{ . }}" alt="{{ index $partners (printf "partner%d" $i) }}" loading="lazy">
+      </a>
+      {{ end }}
+      {{ end }}
     </div>
   </div>
 </section>

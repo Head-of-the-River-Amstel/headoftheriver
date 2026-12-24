@@ -93,3 +93,9 @@
 
 - id: livevideo
   translation: Live video
+
+- id: all_news
+  translation: Al het nieuws
+
+- id: weather_home
+  translation: Weer op de Amstel

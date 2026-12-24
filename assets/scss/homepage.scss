@@ -1,0 +1,503 @@
+///// Shared home page elements /////
+.home-section {
+  padding: 3.5rem 0;
+}
+
+.home-heading {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+
+  h2 {
+    margin: 0;
+    font-size: 2rem;
+    line-height: 1.15;
+    color: var(--head-blue);
+  }
+}
+
+.home-button {
+  padding: 0.5rem 1.25rem;
+  font-weight: 600;
+  color: var(--head-blue);
+  border: 2px solid var(--head-blue);
+  border-radius: 10px;
+  transition: color 0.2s, background-color 0.2s;
+
+  &:hover,
+  &:focus-visible {
+    color: #ffffff;
+    background-color: var(--head-blue);
+  }
+}
+
+.home-waves {
+  position: absolute;
+  right: 0;
+  left: 0;
+  height: 56px;
+  pointer-events: none;
+
+  svg {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 200%;
+    min-width: 1600px;
+    max-width: none;
+    height: 100%;
+    animation: home-wave-drift 24s linear infinite;
+  }
+
+  .home-wave-back {
+    height: 130%;
+    fill: rgba(126, 190, 250, 0.55);
+    animation-duration: 36s;
+    animation-direction: reverse;
+  }
+
+  .home-wave-front {
+    fill: #ffffff;
+  }
+}
+
+.home-waves-top {
+  top: -1px;
+  transform: scaleY(-1);
+}
+
+.home-waves-bottom {
+  bottom: -1px;
+}
+
+@keyframes home-wave-drift {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+///// Quick links /////
+// Leaves room for the cards that overlap the video
+.caption_home {
+  top: calc(50% - 2vw);
+}
+
+.home-intro {
+  position: relative;
+  z-index: 3;
+  display: flow-root;
+  background: linear-gradient(170deg, var(--head-blue) 0%, var(--head-indigo) 100%);
+}
+
+.home-links {
+  position: relative;
+  z-index: 3;
+  margin-top: -3.5vw;
+}
+
+.home-links-grid {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.home-link {
+  display: grid;
+  grid-template-areas: "icon text arrow";
+  grid-template-columns: 2rem 1fr auto;
+  gap: 0 1rem;
+  align-items: center;
+  height: 100%;
+  padding: 0.875rem 1.25rem;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(12, 18, 70, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  &:hover,
+  &:focus-visible {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 32px rgba(12, 18, 70, 0.3);
+
+    .home-link-arrow {
+      transform: translateX(4px);
+    }
+  }
+}
+
+.home-link-icon {
+  grid-area: icon;
+  font-size: 1.5rem;
+  color: var(--head-blue);
+}
+
+.home-link-text {
+  grid-area: text;
+  min-width: 0;
+
+  strong {
+    display: block;
+    font-family: Metropolis-Bold, sans-serif;
+    font-size: 1.25rem;
+    line-height: 1.3;
+    color: var(--head-blue);
+  }
+}
+
+.home-link-arrow {
+  grid-area: arrow;
+  color: var(--head-blue);
+  transition: transform 0.3s ease;
+}
+
+///// News cards /////
+.home-cards {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.home-card {
+  display: block;
+  overflow: hidden;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(12, 18, 70, 0.14);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  &:hover,
+  &:focus-visible {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 32px rgba(12, 18, 70, 0.22);
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    background-color: var(--head-blue);
+  }
+
+  h3 {
+    margin: 0;
+    font-size: 1.25rem;
+    line-height: 1.35;
+  }
+}
+
+.home-card-body {
+  padding: 1.25rem 1.5rem 1.75rem;
+}
+
+.home-card-date {
+  margin-bottom: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--head-blue);
+}
+
+///// Quote and counters /////
+.home-stats {
+  position: relative;
+  overflow: hidden;
+  margin-top: 1rem;
+  padding: 7rem 0;
+  color: #ffffff;
+  background: linear-gradient(170deg, var(--head-blue) 0%, var(--head-indigo) 100%);
+
+  h2 {
+    max-width: 48rem;
+    margin: 0;
+    // Scales down so "Langeafstandskampioenschap" fits on one line on phones
+    font-size: clamp(1.125rem, 6vw, 1.75rem);
+    overflow-wrap: break-word;
+    line-height: 1.25;
+    color: #ffffff;
+  }
+}
+
+.home-stats-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.75rem 1.5rem;
+
+  h2 + & {
+    margin-top: 2.5rem;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.35);
+  }
+
+  strong {
+    display: block;
+    font-family: Metropolis-Bold, sans-serif;
+    font-size: 2.5rem;
+    line-height: 1.2;
+    font-variant-numeric: tabular-nums;
+  }
+
+  span {
+    font-size: 1.125rem;
+  }
+}
+
+///// Weather /////
+.home-weather {
+  display: grid;
+  gap: 1.5rem;
+
+  iframe {
+    width: 100%;
+    height: 325px;
+    background-color: #ffffff;
+    border: 0;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(12, 18, 70, 0.14);
+  }
+}
+
+///// Partners /////
+.home-partners {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+
+  a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 130px;
+    padding: 1.25rem;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(12, 18, 70, 0.14);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    &:hover,
+    &:focus-visible {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 32px rgba(12, 18, 70, 0.22);
+    }
+  }
+
+  img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+  }
+}
+
+///// Live video /////
+.home-video {
+  iframe {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border: 0;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(12, 18, 70, 0.14);
+  }
+
+  p {
+    margin-bottom: 1.5rem;
+    font-size: 1.125rem;
+  }
+
+  iframe + p {
+    margin: 1.5rem 0 0;
+  }
+
+  a {
+    color: var(--head-blue);
+    text-decoration: underline;
+  }
+}
+
+@media (min-width: 768px) {
+  .home-links-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+
+  .home-link {
+    grid-template-areas: "icon arrow" "text text";
+    grid-template-columns: 1fr auto;
+    gap: 0.75rem 1rem;
+    align-content: start;
+    padding: 1.25rem 1.5rem 1.5rem;
+  }
+
+  .home-link-icon {
+    font-size: 1.75rem;
+  }
+
+  .home-heading h2 {
+    font-size: 2.5rem;
+  }
+
+  .home-cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .home-stats h2 {
+    font-size: 2.25rem;
+  }
+
+  .home-stats-list {
+    grid-template-columns: repeat(4, 1fr);
+
+    strong {
+      font-size: 3.25rem;
+    }
+  }
+
+  .home-weather {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .home-partners {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-waves svg {
+    animation: none;
+  }
+
+  .home-link,
+  .home-link-arrow,
+  .home-card,
+  .home-partners a {
+    transition: none;
+  }
+}
+
+///// Message home page /////
+.message-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 3.5rem 0 7rem;
+  color: #ffffff;
+}
+
+.message-hero-grid {
+  display: grid;
+  gap: 3rem;
+  align-items: center;
+}
+
+.message-hero-text {
+  max-width: 36rem;
+  font-size: 1.125rem;
+  line-height: 1.7;
+}
+
+.message-hero-date {
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.message-hero .message-hero-title {
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+  line-height: 1.15;
+  color: #ffffff;
+
+  span {
+    display: block;
+  }
+}
+
+.message-hero-closing {
+  margin-top: 1.25rem;
+  font-weight: 600;
+}
+
+.message-hero-link {
+  display: inline-block;
+  margin-top: 1.75rem;
+  padding: 0.5rem 1.25rem;
+  font-weight: 600;
+  border: 2px solid #ffffff;
+  border-radius: 10px;
+  transition: color 0.2s, background-color 0.2s;
+
+  &:hover,
+  &:focus-visible {
+    color: var(--head-indigo);
+    background-color: #ffffff;
+  }
+}
+
+.message-hero-poster {
+  display: block;
+  width: 100%;
+  max-width: 240px;
+  margin: 0 auto;
+  transform: rotate(3deg);
+  transition: transform 0.3s ease;
+
+  &:hover,
+  &:focus-visible {
+    transform: rotate(0deg) scale(1.02);
+  }
+
+  img {
+    width: 100%;
+    height: auto;
+    border: 6px solid #ffffff;
+    border-radius: 6px;
+    box-shadow: 0 20px 40px rgba(12, 18, 70, 0.4);
+  }
+}
+
+.message-hero-facts {
+  display: grid;
+  gap: 1.25rem;
+  margin-top: 3rem;
+  padding-top: 1.75rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.35);
+
+  strong {
+    display: block;
+    font-family: Metropolis-Bold, sans-serif;
+    font-size: 1.5rem;
+    line-height: 1.3;
+  }
+}
+
+@media (min-width: 768px) {
+  .message-hero-grid {
+    grid-template-columns: 1fr auto;
+  }
+
+  .message-hero .message-hero-title {
+    font-size: 2.75rem;
+  }
+
+  .message-hero-poster {
+    width: 240px;
+    margin-right: 1rem;
+  }
+
+  .message-hero-facts {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .message-hero-poster {
+    width: 320px;
+    max-width: 320px;
+    margin-right: 3rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .message-hero-poster {
+    transition: none;
+  }
+}

@@ -7,12 +7,18 @@ slider:
 
 # Quick links menu
 quick_links:
-  ql_col1: Block schedule
-  ql_col1_link: "deelnemers/tijdschema/"
-  ql_col2: Participants
-  ql_col2_link: "deelnemers/"
-  ql_col3: Pre-registration
-  ql_col3_link: "deelnemers/inschrijving/"
+  - title: "Block schedule"
+    text: "When does your crew race?"
+    link: "deelnemers/tijdschema/"
+    icon: "fa-calendar-days"
+  - title: "Participants"
+    text: "Everything for you and your crew"
+    link: "deelnemers/"
+    icon: "fa-users"
+  - title: "Pre-registration"
+    text: "For international crews"
+    link: "deelnemers/inschrijving/"
+    icon: "fa-pen-to-square"
 
 # Message
 message:

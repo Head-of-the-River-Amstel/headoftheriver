@@ -1,60 +1,30 @@
-//get elements from the DOM
-const counters = document.querySelectorAll(".counters span")
-const container = document.querySelector(".counters")
+(function () {
+    const list = document.querySelector(".home-stats-list");
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!list || reducedMotion || !("IntersectionObserver" in window)) return;
 
-let activated = false;
+    const DURATION = 1500;
+    const counters = list.querySelectorAll("[data-count]");
+    counters.forEach(counter => { counter.textContent = "0"; });
 
-// Add scroll event to the page
-window.addEventListener("scroll", () => {
-    /*If the page is scrolled to the containers element
-    and the counters are not activated */
-    if(
-        pageYOffset > container.offsetTop - container.offsetHeight - 200 
-        && activated === false
-    ) {
-        //select all counters
-        counters.forEach(counter => {
-            //set counter values to zero
-            counter.innerText = 0;
-            /*Set count variable to
-            track the count*/
-            let count = 0;
-
-            //Update count function
-            function updateCount() {
-                //Get counter target number to count to
-                const target = parseInt(counter.dataset.count);
-                //As long as the count is below the target number
-                if (count < target) {
-                    //Increment the count 
-                    count++
-                    //set the counter text to the count
-                    counter.innerText = count;
-                    //Repeat this every 10 milliseconds
-                    setTimeout(updateCount, 10); /*count speed*/
-                // And when the target is reached
-                } else {
-                    counter.innerText = target;
-                }
-            }
-            //Run the function initially
-            updateCount();
-            //Set activated to true
-            activated = true;
-        });
-    /*if the page is scrolled back a
-    certain amount or to the topand activated is true*/
-    } else if(
-        pageYOffset < container.offsetTop - container.offsetHeight - 500 
-        || pageYOffset === 0 
-        && activated === true
-    ) {
-        //select all counter
-        counters.forEach(counter => {
-            //Set counter text back to zero
-            counter.innerText = 0;
-        });
-        //set activated to false
-        activated = false;
+    function animate() {
+        const start = performance.now();
+        function step(now) {
+            const progress = Math.min(Math.max((now - start) / DURATION, 0), 1);
+            const eased = 1 - Math.pow(1 - progress, 3);
+            counters.forEach(counter => {
+                counter.textContent = Math.round(Number(counter.dataset.count) * eased);
+            });
+            if (progress < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
     }
-});
+
+    const observer = new IntersectionObserver(entries => {
+        if (entries.some(entry => entry.isIntersecting)) {
+            observer.disconnect();
+            animate();
+        }
+    }, { threshold: 0.3 });
+    observer.observe(list);
+})();
