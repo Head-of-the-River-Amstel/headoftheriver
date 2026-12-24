@@ -16004,7 +16004,7 @@ html {
   .home-weather {
     grid-template-columns: repeat(2, 1fr); }
   .home-partners {
-    grid-template-columns: repeat(4, 1fr); } }
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); } }
 
 @media (prefers-reduced-motion: reduce) {
   .home-waves svg {

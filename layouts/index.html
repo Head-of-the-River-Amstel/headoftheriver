@@ -108,7 +108,7 @@
     {{ with $quote }}<h2>{{ .title | markdownify }}</h2>{{ end }}
     {{ with $tiles }}
     <ul class="home-stats-list">
-      {{ range $i := seq 4 }}
+      {{ range $i := seq (len $tiles) }}
       {{ with index $tiles (printf "value%d" $i) }}
       <li><strong data-count="{{ . }}">{{ . }}</strong><span>{{ index $tiles (printf "title%d" $i) }}</span></li>
       {{ end }}
@@ -149,7 +149,8 @@
       <h2>{{ i18n "poweredBy" }}</h2>
     </div>
     <div class="home-partners">
-      {{ range $i := seq 4 }}
+      {{/* Each partner has several keys, so the key count always covers the highest number */}}
+      {{ range $i := seq (len $partners) }}
       {{ with index $partners (printf "partner%d_logo" $i) }}
       <a href="{{ index $partners (printf "partner%d_link" $i) }}" target="_blank" rel="noopener">
         <img src="{{ . }}" alt="{{ index $partners (printf "partner%d" $i) }}" loading="lazy">
