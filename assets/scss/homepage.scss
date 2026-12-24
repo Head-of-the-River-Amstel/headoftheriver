@@ -89,7 +89,7 @@
   position: relative;
   z-index: 3;
   display: flow-root;
-  background: linear-gradient(170deg, var(--head-blue) 0%, var(--head-indigo) 100%);
+  background: linear-gradient(170deg, var(--head-blue) 0%, var(--head-indigo) 150%);
 }
 
 .home-links {
@@ -204,7 +204,7 @@
   margin-top: 1rem;
   padding: 7rem 0;
   color: #ffffff;
-  background: linear-gradient(170deg, var(--head-blue) 0%, var(--head-indigo) 100%);
+  background: linear-gradient(170deg, var(--head-blue) 0%, var(--head-indigo) 150%);
 
   h2 {
     max-width: 48rem;
@@ -427,7 +427,7 @@
 
   &:hover,
   &:focus-visible {
-    color: var(--head-indigo);
+    color: var(--head-blue);
     background-color: #ffffff;
   }
 }
