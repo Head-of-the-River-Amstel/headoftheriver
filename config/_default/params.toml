@@ -32,11 +32,11 @@ copyright = "2026 Copyright @headoftheriver.nl - All rights reserved"
 # Preloader
 [preloader]
 enable = false
-preloader = "images/logos/logo_huf7a8c27693522814827308104210c1b5_29134_240x0_resize_q90_h2_lanczos_3.webp" # use jpg, png, svg or gif format.
+preloader = "images/logos/logo.png" # use jpg, png, svg or gif format.
 
 # Navigation button
 [navigation_button]
-enable = false
+enable = true
 label = "Shop"
 link = "https://shop.headoftheriver.nl"
 

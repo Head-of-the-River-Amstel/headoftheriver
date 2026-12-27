@@ -7,19 +7,38 @@ slider:
 
 # Quick links menu
 quick_links:
-  ql_col1: Block schedule
-  ql_col1_link: "deelnemers/tijdschema/"
-  ql_col2: Participants
-  ql_col2_link: "deelnemers/"
-  ql_col3: Results
-  ql_col3_link: "over/uitslagenarchief"
+  - title: "Block schedule"
+    text: "When does your crew race?"
+    link: "deelnemers/tijdschema/"
+    icon: "fa-calendar-days"
+  - title: "Participants"
+    text: "Everything for you and your crew"
+    link: "deelnemers/"
+    icon: "fa-users"
+  - title: "Pre-registration"
+    text: "For international crews"
+    link: "deelnemers/inschrijving/"
+    icon: "fa-pen-to-square"
 
 # Message
 message:
-  enable: false
-  title: "What an unforgettable edition of the Head of the River Amstel 2026! 🎉"
-  description: "With pride, we look back on a wonderful race, full of passion, sportsmanship, and unforgettable moments. And how special it was to experience our very first TV broadcast. And to interview interesting guests from the rowing world. A big thank you to everyone who made this event possible: our amazing participants, dedicated volunteers, ARB members, and everyone else who worked behind the scenes. You made the Head a huge success!    
-    We hope to welcome you all again next year!"
+  enable: true
+  image: "images/poster/poster_HOTR_2027_large.png"
+  image_alt: "Poster for the Head of the River Amstel, 6 and 7 March 2027"
+  date: "6 & 7 March 2027"
+  title:
+    - "Eight kilometres."
+    - "One river."
+    - "Thousands of rowers."
+  description: "Every first weekend of March, the Head of the River Amstel opens the Dutch rowing season. Olympic medallists, student crews, club rowers and emerging talents all row the same race, with thousands of spectators along the banks."
+  closing: "More than a race: this is where the season begins."
+  facts:
+    - value: "± 8 km"
+      label: "along the Amstel"
+    - value: "Since 1933"
+      label: "a rowing tradition"
+    - value: "2 days"
+      label: "of racing"
 
 # Live video
 videolink: 
@@ -47,6 +66,20 @@ linktiles:
   title4: "Trophies"
   value4: 12
  
+# Partners
+partners:
+    partner1: "VHA"
+    partner1_link: "http://www.vharch.nl"
+    partner1_logo: "/over/partners/images/partnerlogos/Logo_VHA_ned.png"
+    partner2: "Jumble"
+    partner2_link: "https://jumble.nl/"
+    partner2_logo: "/over/partners/images/partnerlogos/logo_jumble.png"
+    partner3: "Renault"
+    partner3_link: "https://www.autobedrijf-nieuwendijk.nl/renault/modellen/renault-5/"
+    partner3_logo: "/over/partners/images/partnerlogos/32338_logo-nieuwendijk-renault-2x_default.png"
+    partner4: "Rabobank"
+    partner4_link: "https://www.rabobank.nl/"
+    partner4_logo: "/over/partners/images/partnerlogos/cooperatieve_rabobank.png"
 
 ---
 

@@ -7,20 +7,42 @@ slider:
 
 # Quick links menu
 quick_links:
-  ql_col1: Blokindeling
-  ql_col1_link: "deelnemers/tijdschema/"
-  ql_col2: Deelnemers
-  ql_col2_link: "deelnemers/"
-  ql_col3: Uitslagen
-  ql_col3_link: "over/uitslagenarchief"
+  - title: "Blokindeling"
+    text: "Wanneer vaart jouw ploeg?"
+    link: "deelnemers/tijdschema/"
+    icon: "fa-calendar-days"
+  - title: "Deelnemers"
+    text: "Alles voor jou en je ploeg"
+    link: "deelnemers/"
+    icon: "fa-users"
+  - title: "Uitslagen"
+    text: "Bekijk de afgelopen edities"
+    link: "over/uitslagenarchief/"
+    icon: "fa-trophy"
 
 # Message
 message:
-  enable: false
-  title: "Wat een onvergetelijke editie van de Head of the River Amstel 2026! 🎉"
-  description: "Met trots kijken we terug op een prachtige wedstrijd, vol passie, sportiviteit en onvergetelijke momenten. En wat was het speciaal om onze allereerste TV-uitzending te mogen beleven. En interessante gasten uit de roeiwereld te mogen interviewen. Een mijlpaal die we met z’n allen koesteren.    
-    Een extra dikke dankjewel voor iedereen die dit evenement mogelijk heeft gemaakt: onze geweldige deelnemers, toegewijde vrijwilligers, ARB-leden en alle anderen die achter de schermen hebben gewerkt. Jullie hebben de Head tot een enorm succes gemaakt!    
-    We hopen jullie volgend jaar weer allemaal te mogen verwelkomen!"
+  enable: true
+  image: "images/poster/poster_HOTR_2027_large.png"
+  image_alt: "Poster van de Head of the River Amstel, 6 en 7 maart 2027"
+  date: "6 & 7 maart 2027"
+  title:
+    - "Acht kilometer."
+    - "Eén rivier."
+    - "Duizenden roeiers."
+  description: "Ieder eerste weekend van maart opent de Head of the River Amstel het Nederlandse roeiseizoen. Olympische medaillewinnaars, studentenploegen, verenigingsroeiers en nieuwe talenten varen dezelfde race, met duizenden toeschouwers langs de oevers."
+  closing: "Meer dan een wedstrijd: hier begint het seizoen."
+  link:
+    label: "Lees meer over de historie"
+    url: "over/historie/"
+  facts:
+    - value: "± 8 km"
+      label: "over de Amstel"
+    - value: "Sinds 1933"
+      label: "een roeitraditie"
+    - value: "2 dagen"
+      label: "vol races"
+
 
 # Live video
 videolink: 
@@ -52,14 +74,15 @@ linktiles:
 partners:
     partner1: "VHA"
     partner1_link: "http://www.vharch.nl"
-    partner1_logo: "over/partners/images/partnerlogos/Logo_VHA_ned.png"
+    partner1_logo: "/over/partners/images/partnerlogos/Logo_VHA_ned.png"
     partner2: "Jumble"
     partner2_link: "https://jumble.nl/"
-    partner2_logo: "over/partners/images/partnerlogos/logo_jumble.png"
+    partner2_logo: "/over/partners/images/partnerlogos/logo_jumble.png"
     partner3: "Renault"
     partner3_link: "https://www.autobedrijf-nieuwendijk.nl/renault/modellen/renault-5/"
-    partner3_logo: "over/partners/images/partnerlogos/32338_logo-nieuwendijk-renault-2x_default.png"
+    partner3_logo: "/over/partners/images/partnerlogos/32338_logo-nieuwendijk-renault-2x_default.png"
     partner4: "Rabobank"
     partner4_link: "https://www.rabobank.nl/"
-    partner4_logo: "over/partners/images/partnerlogos/cooperatieve_rabobank.png"
+    partner4_logo: "/over/partners/images/partnerlogos/cooperatieve_rabobank.png"
+
 ---

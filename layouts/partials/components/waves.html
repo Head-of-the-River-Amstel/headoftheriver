@@ -1,0 +1,9 @@
+{{/* Wave edge for blue home page sections. Context: "top" or "bottom".
+The path repeats every 720 units, so shifting it by half its width loops seamlessly. */}}
+<div class="home-waves home-waves-{{ . }}" aria-hidden="true">
+  {{ range slice "back" "front" }}
+  <svg class="home-wave-{{ . }}" viewBox="0 0 2880 60" preserveAspectRatio="none" focusable="false">
+    <path d="M0 30Q180 0 360 30T720 30T1080 30T1440 30T1800 30T2160 30T2520 30T2880 30V60H0Z" />
+  </svg>
+  {{ end }}
+</div>

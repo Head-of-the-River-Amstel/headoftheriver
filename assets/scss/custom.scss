@@ -21,6 +21,7 @@
 
 :root {
   --head-blue: #63B0E3; //  --head-blue: #63B0E3;
+  --head-indigo: #3a47b8;
   --head-light-gray: #f6f6f6;
 }
 
@@ -582,50 +583,6 @@ cursor: pointer;
 ///// Accordions /////
 .accordion.active .accordion-content {
   max-height: 300vh;
-}
-
-///// counter /////
-.counters {
-  position: relative;
-}
-
-.counter_container {
-  
-  width: 100%;
-  max-width: 200px;
-  margin: 0 auto;
-  aspect-ratio: 1/1;
-  border-color: #ffffff;
-  color: #ffffff;
-  background-color: var(--head-blue);
-  border-width: 10px;
-  border-style: solid;
-  border-radius: 50%;
-  display: flex;
-  position: relative;
-  box-sizing: border-box;
-}
-.counter_layout {
-  justify-content: center;
-  display: flex;
-  flex-direction: column;
-  position: relative;
-  flex: 1;
-  max-width: 100%;
-  transition-duration: inherit;
-  box-sizing: border-box;
-}
-.counter {
-  position: relative;
-}
-.counter_textmain {
-  position: relative;
-  will-change: contents;
-  font-weight: 400;
-  margin: 0 auto;
-  word-wrap: break-word;
-  padding: 0;
-  color: #ffffff;
 }
 
 ///// multiple columns in MD /////
