@@ -1,0 +1,116 @@
+///// Winter overlay home page /////
+// Takes no space, so the lights hang over the top of the video
+.winter-lights {
+  position: relative;
+  z-index: 4;
+  height: 0;
+  pointer-events: none;
+
+  svg {
+    display: block;
+  }
+}
+
+// Makes room for the lights above the logo in the video
+.winter-lights ~ .section-hslider {
+  .caption_home {
+    top: calc(50% - 2vw + 12px);
+  }
+
+  .slide_title img {
+    width: 17%;
+    padding-bottom: 12px;
+  }
+}
+
+.winter-bulbs {
+  animation: winter-twinkle 3s ease-in-out infinite alternate;
+}
+
+.winter-bulbs-alt {
+  animation-delay: -3s;
+}
+
+// Stays below the sticky header (z-30) and lets all clicks through
+.winter-snow {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  overflow: hidden;
+  pointer-events: none;
+
+  // Each layer is one tile taller than the screen, so moving it by one tile loops seamlessly
+  div {
+    position: absolute;
+    top: calc(-1 * var(--tile));
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background-size: var(--tile) var(--tile);
+    animation: winter-fall linear infinite;
+  }
+}
+
+// Slightly blue, so flakes stay visible on white sections
+@function flake($x, $y, $size) {
+  @return radial-gradient(
+    circle at $x $y,
+    #e6f3fc 0,
+    #e6f3fc $size * 0.5,
+    rgba(178, 215, 242, 0.7) $size * 0.8,
+    rgba(178, 215, 242, 0) $size + 1px
+  );
+}
+
+.winter-snow .winter-snow-far {
+  --tile: 180px;
+  background-image: flake(12%, 18%, 1.5px), flake(47%, 64%, 1.5px), flake(78%, 31%, 2px), flake(88%, 86%, 1.5px), flake(30%, 90%, 2px);
+  opacity: 0.8;
+  animation-duration: 13s;
+}
+
+.winter-snow .winter-snow-mid {
+  --tile: 290px;
+  background-image: flake(22%, 72%, 3px), flake(58%, 14%, 2.5px), flake(84%, 53%, 3px), flake(9%, 33%, 2.5px);
+  opacity: 0.9;
+  animation-duration: 12s;
+}
+
+.winter-snow .winter-snow-near {
+  --tile: 430px;
+  background-image: flake(16%, 28%, 4.5px), flake(67%, 81%, 4px), flake(82%, 19%, 5px);
+  animation-duration: 11s;
+}
+
+@keyframes winter-fall {
+  to {
+    transform: translateY(var(--tile));
+  }
+}
+
+@keyframes winter-twinkle {
+  from {
+    opacity: 1;
+  }
+
+  to {
+    opacity: 0.45;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .winter-snow {
+    display: none;
+  }
+
+  .winter-bulbs {
+    animation: none;
+  }
+}
+
+@media print {
+  .winter-lights,
+  .winter-snow {
+    display: none;
+  }
+}

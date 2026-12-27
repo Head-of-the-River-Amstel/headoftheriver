@@ -1,4 +1,7 @@
 ---
+# Snow and Christmas lights (set to false after the holidays)
+winter_overlay: true
+
 # Slider
 slider:
   title_on: true
